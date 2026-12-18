@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Manajemen Musholamu</string>
+    <string name="title_activity_main">Manajemen Musholamu</string>
+    <string name="package_name">id.musholamu.app</string>
+    <string name="custom_url_scheme">id.musholamu.app</string>
+</resources>
